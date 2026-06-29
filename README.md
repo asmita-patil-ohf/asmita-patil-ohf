@@ -1,4 +1,4 @@
-# Heyy, I'm Asmita
+# Heyy, I'm Asmita Patil
 
 🎓 Engineering Student  
 💻 Learning Software Development & AI  
@@ -9,7 +9,7 @@
 ## 🌱 Currently Learning
 - Data Structures & Algorithms
 - Software Engineering
-- Web Development
+- Backend Development
 - AI Agents
 
 ---
@@ -17,9 +17,10 @@
 ## 🛠️ Tech Stack
 - Java
 - CPP
-- HTML/CSS
-- Git & GitHub
+- Python
 - API
+- Git & GitHub
+- FastAPI
 ---
 
 ---
