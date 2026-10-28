@@ -1,4 +1,4 @@
-# Heyy, I'm Asmita Patil
+# Heyy, I'm Asmita Patil!!
 
 🎓 Engineering Student  
 💻 Learning Software Development & AI  
@@ -20,7 +20,6 @@
 - Python
 - API
 - Git & GitHub
-- FastAPI
 ---
 
 ---
